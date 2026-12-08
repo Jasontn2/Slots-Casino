@@ -16,6 +16,16 @@ npm run simulate   # 10 Mio. Spins + 100k Bonus-Käufe, gibt RTP & Verteilung au
 npm run simulate -- --spins 2000000 --seed 42 --buys 20000
 ```
 
+## Online spielen
+
+Live-Version: **https://jasontn2.github.io/Slots-Casino/**
+
+Nach Änderungen neu veröffentlichen:
+
+```bash
+npm run deploy     # baut das Spiel und lädt dist/ auf den Branch gh-pages hoch
+```
+
 Bedienung:
 - **Leertaste / Spin-Button:** drehen. Während eines Spins löst die Taste einen **Slam Stop** aus, dann läuft alles im Zeitraffer.
 - **Tippen aufs Spielfeld:** Hochzählen überspringen bzw. Overlays weiterschalten.
